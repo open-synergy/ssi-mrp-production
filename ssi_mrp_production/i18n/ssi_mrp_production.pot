@@ -1,0 +1,504 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_mrp_production
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__active
+msgid "Active"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__date_backdating
+msgid "Actual Movement Date"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_all_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_all_group
+msgid "All"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.bill_of_material_group
+msgid "Bill of Material"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__cancel_ok
+msgid "Can Cancel"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__cancel_confirm_ok
+msgid "Can Cancel (Confirmation)"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__check_availability_ok
+msgid "Can Check availability"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__confirm_ok
+msgid "Can Confirm"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__lock_ok
+msgid "Can Lock"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__mark_done_ok
+msgid "Can Mark as Done"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__plan_ok
+msgid "Can Plan"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__scrap_ok
+msgid "Can Scrap"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__unbuild_ok
+msgid "Can Unbuild"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__unlock_ok
+msgid "Can Unlock"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__unplan_ok
+msgid "Can Unplan"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__unreserve_ok
+msgid "Can Unreserve"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__validate_ok
+msgid "Can Validate"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__code
+msgid "Code"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_company_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_company_group
+msgid "Company"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_company_child_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_company_child_group
+msgid "Company and All Child Companies"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__id
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__id
+msgid "ID"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_needaction
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production____last_update
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_module_category
+msgid "Manufacture"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_configurator_module_category
+msgid "Manufacture - Configurator"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_data_ownership_module_category
+msgid "Manufacture - Data Ownership"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_report_module_category
+msgid "Manufacture - Report"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_wizard_module_category
+msgid "Manufacture - Wizard"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_workflow_module_category
+msgid "Manufacture - Workflow"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_order_data_ownership_module_category
+#: model:ir.module.category,name:ssi_mrp_production.manufacture_order_module_category
+msgid "Manufacture Order"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_type_group
+msgid "Manufacture Order Type"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.actions.act_window,name:ssi_mrp_production.mrp_production_type_action
+#: model:ir.ui.menu,name:ssi_mrp_production.mrp_production_type_menu
+msgid "Manufacturing Order Types"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model,name:ssi_mrp_production.model_mrp_production_type
+msgid "Manufacturing Production Type"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__name
+msgid "Name"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:mrp_production_type,name:ssi_mrp_production.mrp_production_type_normal
+msgid "Normal"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__note
+msgid "Note"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model_terms:ir.ui.view,arch_db:ssi_mrp_production.mrp_production_form_view
+msgid "Policies"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__policy_template_id
+msgid "Policy Template"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model,name:ssi_mrp_production.model_mrp_production
+msgid "Production Order"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model_terms:ir.ui.view,arch_db:ssi_mrp_production.mrp_production_form_view
+msgid "Reload Template Policy"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.original_manufacture_group
+msgid "Show original manufacture menu"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__stock_valuation_id
+msgid "Stock Valuation"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__value
+msgid "Total Value"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__type_id
+msgid "Type"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.module.category,name:ssi_mrp_production.unbuild_order_data_ownership_module_category
+#: model:ir.module.category,name:ssi_mrp_production.unbuild_order_module_category
+msgid "Unbuild Order"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production__unit_cost
+msgid "Unit Value"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_unread
+msgid "Unread Messages"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_user_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_user_group
+msgid "User"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_validator_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_validator_group
+msgid "Validator"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model_terms:ir.ui.view,arch_db:ssi_mrp_production.mrp_production_form_view
+msgid "Valuation"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:res.groups,name:ssi_mrp_production.manufacture_order_viewer_group
+#: model:res.groups,name:ssi_mrp_production.unbuild_order_viewer_group
+msgid "Viewer"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,field_description:ssi_mrp_production.field_mrp_production_type__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: model:ir.model.fields,help:ssi_mrp_production.field_mrp_production_type__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_mrp_production
+#: code:addons/ssi_mrp_production/models/mrp_production.py:0
+#, python-format
+msgid "You can not process an actual movement date in the future."
+msgstr ""
