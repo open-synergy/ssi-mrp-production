@@ -1,0 +1,62 @@
+scenarios:
+  - name: "MRP Production Type - Create and verify master data"
+    steps:
+      - step: "Create MRP production type"
+        action: "create"
+        model: "mrp_production_type"
+        save_as: "production_type"
+        values:
+          name: "Test Production Type"
+          code: "TPT001"
+
+      - step: "Assert production type created"
+        action: "assert"
+        target: "production_type"
+        asserts:
+          name:
+            type: "value"
+            expected: "Test Production Type"
+          code:
+            type: "value"
+            expected: "TPT001"
+          active:
+            type: "value"
+            expected: true
+
+      - step: "Update production type name"
+        action: "write"
+        target: "production_type"
+        values:
+          name: "Test Production Type Updated"
+
+      - step: "Assert production type updated"
+        action: "assert"
+        target: "production_type"
+        asserts:
+          name:
+            type: "value"
+            expected: "Test Production Type Updated"
+
+  - name: "MRP Production Type - Deactivate master data"
+    steps:
+      - step: "Create MRP production type to deactivate"
+        action: "create"
+        model: "mrp_production_type"
+        save_as: "production_type_inactive"
+        values:
+          name: "Inactive Production Type"
+          code: "TIPT001"
+
+      - step: "Deactivate production type"
+        action: "write"
+        target: "production_type_inactive"
+        values:
+          active: false
+
+      - step: "Assert production type deactivated"
+        action: "assert"
+        target: "production_type_inactive"
+        asserts:
+          active:
+            type: "value"
+            expected: false
